@@ -1,0 +1,7 @@
+{
+  "name": "vocality-design-reference",
+  "version": "0.1.0",
+  "description": "Public-safe design reference packet for the Vocality booking interface and future design system work.",
+  "license": "UNLICENSED",
+  "private": true
+}
